@@ -1,0 +1,70 @@
+<html>
+<head>
+<title>Cars Gallery</title>
+<style>
+.container {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 0px;
+}
+div {
+    padding: 20px;
+    text-align: center;
+    border: 1px solid black;
+}
+.nav { background-color: turquoise; }
+.header { background-color: red; grid-column: 2 / 5; }
+.sidebar { background-color: lightblue; grid-row: 2 / 4; }
+.hero { background-color: lightgreen; grid-column: 2 / 5; }
+.card1, .card2, .card3 { background-color: yellow; }
+.footer { background-color: orange; grid-column: 1 / 5; }
+img { width: 150px; }
+</style>
+</head>
+<body>
+<div class="container">
+
+<div class="nav">
+<h2>Menu</h2>
+<a href="index.html">Home</a><br><br>
+<a href="story.html">Story</a><br><br>
+<a href="characters.html">Characters</a><br><br>
+<a href="gallery.html">Gallery</a>
+</div>
+
+<div class="header">
+<h1>Cars Gallery</h1>
+<p>Some pictures and information about the Cars movie</p>
+</div>
+
+<div class="sidebar">
+<h2>Gallery</h2>
+<p>Here are some pictures from Cars</p>
+</div>
+
+<div class="hero">
+<h2>Cars Movie Poster</h2>
+<img src="https://www.impawards.com/2006/posters/cars.jpg">
+<p>The original Cars movie poster</p>
+</div>
+
+<div class="card1">
+<h2>Lightning McQueen</h2>
+<img src="https://www.impawards.com/2006/posters/cars.jpg">
+<p>The main racing character</p>
+</div>
+
+<div class="card2">
+<h2>Radiator Springs</h2>
+<p>A small town where Lightning meets his friends</p>
+</div>
+
+<div class="card3">
+<h2>Racing</h2>
+<p>Racing is an important part of the movie</p>
+</div>
+
+
+</div>
+</body>
+</html>
